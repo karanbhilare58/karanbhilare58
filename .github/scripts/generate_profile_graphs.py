@@ -120,7 +120,7 @@ def generate_languages(language_bytes):
             parts.append(f'<rect x="42" y="{y + 27}" width="908" height="13" rx="6" fill="#21262d"/>')
             parts.append(f'<rect x="42" y="{y + 27}" width="{908 * pct / 100:.2f}" height="13" rx="6" fill="{colors.get(language, "#58a6ff")}"/>')
             y += 43
-    parts.append(text(42, 365, "Based on GitHub language byte counts across public, non-fork repositories.", 11, "#6e7681"))
+    parts.append(text(42, 365, "Based on GitHub language byte counts across public, non-fork, non-archived repositories.", 11, "#6e7681"))
     write_svg("languages.svg", "".join(parts))
 
 
@@ -146,7 +146,7 @@ def generate_repositories(repos):
             parts.append(f'<rect x="330" y="{y}" width="{bar_width:.2f}" height="17" rx="8" fill="url(#accent)"/>')
             parts.append(text(954, y + 14, f"★ {stars}  ·  forks {forks}", 12, "#8b949e", "600", "end"))
             y += 47
-    parts.append(text(42, 365, "Public repositories owned by this account; forks excluded.", 11, "#6e7681"))
+    parts.append(text(42, 365, "Public, non-archived repositories owned by this account; forks excluded.", 11, "#6e7681"))
     write_svg("repositories.svg", "".join(parts))
 
 
