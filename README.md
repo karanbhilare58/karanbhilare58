@@ -1,29 +1,24 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Karan+Bhilare+%F0%9F%91%8B;AI%2FML+Developer+%7C+Data+Science;Building+RAG+%26+LLM+Applications;Deep+Learning+%7C+NLP+%7C+Computer+Vision" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Karan+Bhilare+%F0%9F%91%8B;AI%2FML+%26+Generative+AI+Developer;Building+RAG+%26+LLM+Applications;Learning+AI+Security+%7C+LLMOps+%7C+Evals" alt="Typing animation introducing Karan Bhilare" />
 
-<h3>AI/ML Developer • Generative AI • Data Science</h3>
+<h3>AI/ML Developer · Generative AI · Applied Machine Learning</h3>
 
 <p>
-Building practical AI applications through Machine Learning, Deep Learning,
-Large Language Models, Retrieval-Augmented Generation and backend development.
+I build practical AI applications across machine learning, computer vision, NLP
+and retrieval-augmented generation — with an increasing focus on secure and
+reliable LLM applications.
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=karanbhilare58&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/karanbhilare58?label=FOLLOWERS&style=for-the-badge&color=blue&logo=github" />
-<img src="https://img.shields.io/github/stars/karanbhilare58?label=STARS&style=for-the-badge&color=yellow&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=karanbhilare58&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/karanbhilare58?label=FOLLOWERS&style=for-the-badge&color=blue&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/karanbhilare58?label=STARS&style=for-the-badge&color=yellow&logo=github" alt="GitHub stars" />
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/karanbhilare58/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:karanbhilare58@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/karanbhilare58">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://linkedin.com/in/karanbhilare58/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:karanbhilare58@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/karanbhilare58"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -32,191 +27,181 @@ Large Language Models, Retrieval-Augmented Generation and backend development.
 ## 👨‍💻 About Me
 
 - 🎓 Information Technology undergraduate at **Dr. D. Y. Patil Institute of Technology, Pune** (2024–2028).
-- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Data Science.
-- 🧠 Building applications using **Generative AI, RAG, LLMs, NLP and Computer Vision**.
-- ⚙️ Developing end-to-end AI applications with Python, FastAPI, Flask and Docker.
-- ☁️ Exploring cloud technologies and application deployment using Google Cloud Platform.
-- 👥 Co-Lead of the AI/ML vertical at **BinaryBrains DIT**.
-- 🌱 Currently exploring **Agentic AI, LangGraph, LLM evaluation and production RAG systems**.
-
----
+- 🤖 Focused on **Machine Learning, Deep Learning, Data Science and Generative AI**.
+- 🧠 Building applications involving **RAG, LLMs, NLP and Computer Vision**.
+- ⚙️ Developing end-to-end applications with Python, FastAPI, Flask and Docker.
+- 👥 Co-Lead of the **AI/ML vertical at BinaryBrains DIT**.
+- 🔐 Recently expanding into **AI Security, LLM Gateways, Guardrails and LLM Evaluation**.
 
 ## 🧰 Technical Skills
 
 ### 💻 Programming & Data Science
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,mysql" />
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,mysql&perline=8" alt="Python, Java, C++ and MySQL icons" />
 </p>
 
-`Python` `Java` `C++` `SQL` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+`Python` · `Java` · `C++` · `SQL` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn`
 
-`Data Cleaning` `Exploratory Data Analysis` `Feature Engineering` `Data Preprocessing`
+`Data Cleaning` · `Exploratory Data Analysis` · `Feature Engineering` · `Data Preprocessing`
 
 ### 🤖 Machine Learning & Deep Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=8" alt="PyTorch, TensorFlow and scikit-learn icons" />
 </p>
 
-`Scikit-learn` `PyTorch`  `Regression`
+`Scikit-learn` · `PyTorch` · `TensorFlow / Keras (internship exposure)` · `Random Forest` · `XGBoost`
 
-`Classification` `Clustering` `Random Forest` `XGBoost` `Model Evaluation`
-
-`Transfer Learning` `Neural Networks` `VGG16`
+`Classification` · `Regression` · `Model Evaluation` · `Transfer Learning` · `VGG16`
 
 ### 👁️ Computer Vision & NLP
 
 <p>
-  <img src="https://skillicons.dev/icons?i=opencv" />
+  <img src="https://skillicons.dev/icons?i=opencv&perline=8" alt="OpenCV icon" />
 </p>
 
-`OpenCV` `EasyOCR` `Image Processing` `Image Classification`
+`OpenCV` · `EasyOCR` · `Image Processing` · `Image Classification`
 
-`Natural Language Processing` `Hugging Face` `Transformers` `T5`
+`Hugging Face` · `Transformers` · `T5` · `SAMSum` · `Text Summarization`
 
-`Text Summarization` `Tokenization` 
-
-### 🧠 Generative AI & LLM Engineering
+### 🧠 Generative AI & RAG
 
 <p>
-  <img src="https://skillicons.dev/icons?i=langchain" />
+  <img src="https://img.shields.io/badge/LangChain-RAG%20Framework-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/FAISS-Vector%20Search-4285F4?style=for-the-badge" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Groq-LLM%20Inference-F55036?style=for-the-badge" alt="Groq" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=for-the-badge" alt="Hugging Face" />
 </p>
 
-`Generative AI` `Large Language Models` `Retrieval-Augmented Generation`
+`Retrieval-Augmented Generation` · `LangChain` · `FAISS` · `Sentence Transformers`
 
-`LangChain` `LangGraph` `FAISS` `ChromaDB` `Vector Search`
+`Embeddings` · `Semantic Search` · `Document Chunking` · `Prompt Engineering` · `Qwen`
 
-`Sentence Transformers` `Embeddings` `Groq API` `Qwen`
-
-`Prompt Engineering` `Document Processing` `Semantic Search`
-
-### ⚙️ Backend Development & Deployment
+### ⚙️ Backend, Deployment & Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,vite,docker" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,vite,docker,sqlite&perline=8" alt="FastAPI, Flask, React, Vite, Docker and SQLite icons" />
 </p>
 
-`FastAPI` `Flask` 
-
-`SQLite` `Docker` `API Integration` `Application Deployment`
-
-### ☁️ Cloud & Developer Tools
+`FastAPI` · `Flask` · `REST APIs` · `React` · `Vite` · `SQLite` · `Docker`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=gcp,git,github,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=gcp,git,github,githubactions,linux,vscode&perline=8" alt="Google Cloud, Git, GitHub, GitHub Actions, Linux and VS Code icons" />
 </p>
 
-`Google Cloud Platform` `Git` `GitHub` `Linux` `VS Code` `Jupyter Notebook`
+`Google Cloud Platform (deployment exposure)` · `Git` · `GitHub Actions` · `Linux` · `VS Code` · `Jupyter Notebook`
+
+### 🔐 AI Security, LLM Gateways & Evaluation — Currently Learning
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20Security-Learning-8A2BE2?style=for-the-badge" alt="AI Security learning" />
+  <img src="https://img.shields.io/badge/LLM%20Gateways-Learning-2563EB?style=for-the-badge" alt="LLM gateways learning" />
+  <img src="https://img.shields.io/badge/Guardrails-Learning-0E8A73?style=for-the-badge" alt="Guardrails learning" />
+  <img src="https://img.shields.io/badge/LLM%20Evals-Learning-D97706?style=for-the-badge" alt="LLM evaluations learning" />
+</p>
+
+- **AI Security:** prompt-injection risks, secure credential handling and data exposure awareness.
+- **LLM Gateways:** provider abstraction, model routing, authentication, rate limits and usage controls.
+- **Guardrails:** input/output validation, policy checks and safer tool-use boundaries.
+- **LLM Evaluation:** evaluation datasets, response quality, retrieval relevance, groundedness and regression testing.
+
+*These are current learning areas; the labels do not imply production-level expertise or certification.*
 
 ---
 
 ## 💼 Experience & Leadership
 
-### 👥 Co-Lead – Artificial Intelligence & Machine Learning
+### 👥 Co-Lead — Artificial Intelligence & Machine Learning
 
-**BinaryBrains | Dr. D. Y. Patil Institute of Technology**
+**BinaryBrains · Dr. D. Y. Patil Institute of Technology**
 
-- Co-leading the AI/ML vertical of the BinaryBrains student community.
-- Supporting technical learning and project development within the AI/ML team.
-- Contributing to collaborative learning and practical AI/ML initiatives.
+- Co-leading the club's AI/ML vertical and supporting its technical learning activities.
+- Contributing to collaborative learning and practical AI/ML project development.
 
 ### 💻 AI & Machine Learning Intern
 
-**Pluto Academy**
+**Pluto Academy · One-month remote internship**
 
-- Completed a one-month remote AI & Machine Learning internship.
 - Performed exploratory data analysis and data preprocessing using Python, Pandas and NumPy.
-- Developed and evaluated machine learning classification models using Scikit-learn.
-- Worked with practical datasets and end-to-end machine learning workflows.
-- Gained exposure to TensorFlow and Keras.
+- Developed and evaluated classification models using Scikit-learn.
+- Worked through practical machine learning workflows and gained exposure to TensorFlow and Keras.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 RAG Pipeline – Document Question Answering
+### 1. 🤖 RAG Pipeline — Document Question Answering
 
-A Retrieval-Augmented Generation application that enables users to ask questions about documents and receive context-aware answers using semantic retrieval and LLMs.
+A document question-answering pipeline that retrieves relevant passages from user-provided files and uses an LLM to generate context-grounded responses.
 
-**Key Features**
-- Supports PDF, TXT, CSV, XLSX, DOCX and JSON documents.
-- Text splitting and chunking using LangChain.
-- Semantic embeddings using `all-MiniLM-L6-v2`.
-- FAISS vector search for relevant document retrieval.
-- Groq LLM integration for response generation.
+**Engineering highlights**
+- Ingests PDF, TXT, CSV, XLSX, DOCX and JSON documents.
+- Uses LangChain for document loading and recursive text chunking.
+- Generates embeddings with `all-MiniLM-L6-v2` and indexes them in FAISS.
+- Retrieves the most relevant chunks and passes context to a Groq-hosted Qwen model.
+- Current implementation uses approximately 1,000-character chunks, 200-character overlap and top-5 retrieval.
 
-**Tech Stack:** Python · LangChain · FAISS · Sentence Transformers · Groq · RAG
+**Stack:** Python · LangChain · Sentence Transformers · FAISS · Groq · Qwen
 
-<a href="https://github.com/karanbhilare58/RAG-PIPELINE">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/github/last-commit/karanbhilare58/RAG-PIPELINE?style=flat-square" />
+<a href="https://github.com/karanbhilare58/RAG-PIPELINE"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" alt="View RAG Pipeline repository" /></a>
+<img src="https://img.shields.io/github/last-commit/karanbhilare58/RAG-PIPELINE?style=flat-square" alt="RAG Pipeline last commit" />
 
 ---
 
 ### 2. 🧠 Kidney CT Image Classification
 
-A deep learning application that classifies kidney CT scan images into four categories: Normal, Cyst, Stone and Tumor.
+A PyTorch transfer-learning application that classifies kidney CT images into four dataset categories: Normal, Cyst, Stone and Tumor.
 
-**Key Features**
-- Transfer learning using the VGG16 architecture.
-- Model development using PyTorch and Torchvision.
-- Four-class image classification.
-- FastAPI backend for model inference.
-- React and Vite frontend for user interaction.
+**Engineering highlights**
+- Uses VGG16 with a PyTorch training and inference pipeline.
+- Works with a 12,446-image public benchmark dataset.
+- Groups exact duplicate image hashes before train/validation/test partitioning to reduce direct duplicate leakage.
+- Includes a FastAPI inference backend and React + Vite frontend.
+- Includes automated backend tests for checkpoint loading, preprocessing, prediction responses and invalid input handling.
 
-**Tech Stack:** Python · PyTorch · Torchvision · VGG16 · FastAPI · React · Vite
+**Important limitation:** Patient identifiers were not available in the source dataset, so patient-level separation could not be established. This is an educational project, not a clinically validated diagnostic system.
 
-<a href="https://github.com/karanbhilare58/Kidney-CT-Image-Classification_">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/github/last-commit/karanbhilare58/Kidney-CT-Image-Classification_?style=flat-square" />
+**Stack:** Python · PyTorch · Torchvision · VGG16 · FastAPI · React · Vite
 
-*Educational project; not clinically validated for medical diagnosis.*
+<a href="https://github.com/karanbhilare58/Kidney-CT-Image-Classification_"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" alt="View Kidney CT project repository" /></a>
+<img src="https://img.shields.io/github/last-commit/karanbhilare58/Kidney-CT-Image-Classification_?style=flat-square" alt="Kidney CT last commit" />
 
 ---
 
-### 3. 🧾 AI Receipt OCR – Intelligent Data Extraction
+### 3. 🧾 AI Receipt OCR — Intelligent Data Extraction
 
-An OCR-based application that extracts structured information from receipt images using image preprocessing and text recognition.
+An OCR application that extracts structured receipt fields through image preprocessing, text recognition and rule-based parsing.
 
-**Key Features**
-- Image preprocessing using OpenCV.
-- Text extraction using EasyOCR.
-- Receipt field parsing and structured data extraction.
-- Flask backend and REST API integration.
-- SQLite database storage.
-- Docker containerization.
+**Engineering highlights**
+- Applies OpenCV preprocessing and EasyOCR text extraction.
+- Extracts date, subtotal, tax and total fields.
+- Provides Flask APIs, receipt history, batch processing and SQLite persistence.
+- Includes a ground-truth evaluation script and CSV reporting.
+- **Evaluation result:** 61 of 63 fields correct (96.83%) across 17 receipt images. This is a small project-specific evaluation set, not a broad benchmark.
 
-**Evaluation:** 96.83% field extraction accuracy across 17 evaluated receipts (61 out of 63 fields).
+**Stack:** Python · OpenCV · EasyOCR · Flask · SQLite · REST APIs · Docker
 
-**Tech Stack:** Python · OpenCV · EasyOCR · Flask · SQLite · REST APIs · Docker
-
-<a href="https://github.com/karanbhilare58/OCR_Project">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/github/last-commit/karanbhilare58/OCR_Project?style=flat-square" />
+<a href="https://github.com/karanbhilare58/OCR_Project"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" alt="View Receipt OCR repository" /></a>
+<img src="https://img.shields.io/github/last-commit/karanbhilare58/OCR_Project?style=flat-square" alt="Receipt OCR last commit" />
 
 ---
 
-### 4. 📝 Dialogue & Text Summarizer – T5 Transformer
+### 4. 📝 Dialogue & Text Summarizer — T5 Transformer
 
-An NLP application focused on generating concise summaries of dialogues and text using the T5 Transformer architecture.
+An NLP web application that generates abstractive summaries of dialogues and text using a T5 model fine-tuned on the SAMSum dataset.
 
-**Key Features**
-- T5 Transformer-based summarization.
-- SAMSum dataset for dialogue summarization.
-- Fine-tuning workflow using Hugging Face Transformers.
-- PyTorch-based model development.
-- FastAPI backend for summarization requests.
+**Engineering highlights**
+- Includes a notebook-based data preparation, tokenization and fine-tuning workflow.
+- Uses Hugging Face Transformers and PyTorch.
+- Supports a locally saved fine-tuned checkpoint, with a `t5-small` fallback when the local model is unavailable.
+- Serves summarization requests through FastAPI with a browser-based dashboard.
+- ROUGE or other benchmark scores are not currently reported in the project README.
 
-**Tech Stack:** Python · PyTorch · T5 · Hugging Face · Transformers · NLP · FastAPI
+**Stack:** Python · PyTorch · T5 · Hugging Face · Transformers · SAMSum · FastAPI
 
-<a href="https://github.com/karanbhilare58/text-summarizer-t5">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/github/last-commit/karanbhilare58/text-summarizer-t5?style=flat-square" />
+<a href="https://github.com/karanbhilare58/text-summarizer-t5"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" alt="View T5 summarizer repository" /></a>
+<img src="https://img.shields.io/github/last-commit/karanbhilare58/text-summarizer-t5?style=flat-square" alt="T5 summarizer last commit" />
 
 ---
 
@@ -224,23 +209,19 @@ An NLP application focused on generating concise summaries of dialogues and text
 
 <div align="center">
 
-<!-- Profile metrics generated by this repository's GitHub Actions workflow -->
 <img width="100%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/stats.svg" alt="GitHub profile overview" />
 
 <br/><br/>
 
-<!-- Language distribution and top repositories -->
-<img width="49%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/languages.svg" alt="Most used programming languages" />
+<img width="49%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/languages.svg" alt="Programming language distribution; notebook files excluded" />
 <img width="49%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/repositories.svg" alt="Top repositories by stars" />
 
 <br/><br/>
 
-<!-- Monthly contribution trend from GitHub's contribution calendar -->
-<img width="100%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/activity.svg" alt="Monthly GitHub contribution activity" />
+<img width="100%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/activity.svg" alt="Monthly GitHub contribution activity over the last 12 months" />
 
 <br/><br/>
 
-<!-- Contribution streak -->
 <img width="75%" src="https://streak-stats.demolab.com?user=karanbhilare58&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
@@ -251,7 +232,7 @@ An NLP application focused on generating concise summaries of dialogues and text
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img width="95%" src="https://raw.githubusercontent.com/karanbhilare58/karanbhilare58/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 
 </div>
 
@@ -259,10 +240,10 @@ An NLP application focused on generating concise summaries of dialogues and text
 
 <div align="center">
 
-### 💡 Building intelligent systems. Learning continuously. Creating practical impact.
+### 💡 Building practical AI. Learning to make it secure, reliable and measurable.
 
-**Thanks for visiting my GitHub profile!**
+**Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00BFFF&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00BFFF&height=100&section=footer" alt="Decorative blue wave footer" />
 
 </div>
