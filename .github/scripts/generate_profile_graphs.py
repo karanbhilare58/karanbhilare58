@@ -188,11 +188,12 @@ def generate_activity():
                 totals[month] += int(day.get("contributionCount", 0))
         labels = []
         for offset in range(11, -1, -1):
-            month_date = (now.replace(day=1) - timedelta(days=offset * 30))
-            key = month_date.strftime("%Y-%m")
-            if key not in labels:
-                labels.append(key)
-        labels = labels[-12:]
+            month_number = now.month - offset
+            year_number = now.year
+            while month_number <= 0:
+                month_number += 12
+                year_number -= 1
+            labels.append(f"{year_number:04d}-{month_number:02d}")
         values = [totals.get(key, 0) for key in labels]
         max_value = max(values) if values else 0
         max_scale = max(1, max_value)
