@@ -120,7 +120,7 @@ def generate_languages(language_bytes):
             parts.append(f'<rect x="42" y="{y + 27}" width="908" height="13" rx="6" fill="#21262d"/>')
             parts.append(f'<rect x="42" y="{y + 27}" width="{908 * pct / 100:.2f}" height="13" rx="6" fill="{colors.get(language, "#58a6ff")}"/>')
             y += 43
-    parts.append(text(42, 365, "Based on GitHub language byte counts across public, non-fork, non-archived repositories.", 11, "#6e7681"))
+    parts.append(text(42, 365, "Based on GitHub language byte counts across public, non-fork, non-archived repositories; Jupyter Notebook files excluded.", 11, "#6e7681"))
     write_svg("languages.svg", "".join(parts))
 
 
@@ -236,6 +236,10 @@ def main():
         try:
             languages = api_get(f"{API}/repos/{full_name}/languages")
             for language, count in languages.items():
+                # Notebook files are useful in data-science work, but including
+                # them in the language mix can hide the actual application code.
+                if language.strip().lower() in {"jupyter notebook", "ipython notebook"}:
+                    continue
                 language_bytes[language] += int(count)
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError) as exc:
             print(f"WARNING: skipped language data for {full_name}: {exc}")
