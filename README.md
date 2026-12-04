@@ -59,7 +59,7 @@ Large Language Models, Retrieval-Augmented Generation and backend development.
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
 </p>
 
-`Scikit-learn` `PyTorch` `TensorFlow` `Keras` `Regression`
+`Scikit-learn` `PyTorch`  `Regression`
 
 `Classification` `Clustering` `Random Forest` `XGBoost` `Model Evaluation`
 
@@ -75,7 +75,7 @@ Large Language Models, Retrieval-Augmented Generation and backend development.
 
 `Natural Language Processing` `Hugging Face` `Transformers` `T5`
 
-`Text Summarization` `Tokenization` `SAMSum`
+`Text Summarization` `Tokenization` 
 
 ### 🧠 Generative AI & LLM Engineering
 
@@ -97,7 +97,7 @@ Large Language Models, Retrieval-Augmented Generation and backend development.
   <img src="https://skillicons.dev/icons?i=fastapi,flask,react,vite,docker" />
 </p>
 
-`FastAPI` `Flask` `REST APIs` `React` `Vite`
+`FastAPI` `Flask` 
 
 `SQLite` `Docker` `API Integration` `Application Deployment`
 
